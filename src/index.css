@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Outfit', sans-serif;
+    --font-sans: 'Outfit', sans-serif;
+    --font-mono: monospace;
+    --color-bauhaus-bg: #F0F0F0;
+    --color-bauhaus-black: #121212;
+    --color-bauhaus-red: #D02020;
+    --color-bauhaus-blue: #1040C0;
+    --color-bauhaus-yellow: #F0C020;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F0F0F0;
+    color: #121212;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: var(--font-heading);
+    font-weight: 900;
+  }
+}
+
+/* ==========================================================================
+   Bauhaus Constructivist Modernism Styles & Utilities
+   ========================================================================== */
+
+/* Hard Offset Shadows */
+.shadow-bauhaus-sm {
+  box-shadow: 3px 3px 0px 0px #121212;
+}
+
+.shadow-bauhaus-md {
+  box-shadow: 4px 4px 0px 0px #121212;
+}
+
+.shadow-bauhaus-lg {
+  box-shadow: 6px 6px 0px 0px #121212;
+}
+
+.shadow-bauhaus-xl {
+  box-shadow: 8px 8px 0px 0px #121212;
+}
+
+/* Pressed button state */
+.bauhaus-press {
+  transition: transform 0.1s ease-out, box-shadow 0.1s ease-out;
+}
+.bauhaus-press:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px #121212 !important;
+}
+
+/* Card Hover Lift */
+.bauhaus-hover-lift {
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+.bauhaus-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 10px 10px 0px 0px #121212;
+}
+
+/* Dot Pattern Background */
+.bg-bauhaus-dots {
+  background-image: radial-gradient(#121212 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.bg-bauhaus-dots-white {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.4) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F0F0F0;
+  border-left: 2px solid #121212;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #121212;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D02020;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}

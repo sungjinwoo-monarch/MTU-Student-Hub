@@ -1,0 +1,6 @@
+{
+  "name": "MTU Student Hub",
+  "description": "An unofficial student-built academic resource hub for Manipur Technical University (MTU) students with semester-wise notes, assignments, practicals, PYQs and study materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
